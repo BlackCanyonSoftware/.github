@@ -15,7 +15,11 @@
 Black Canyon Software builds two things: its own products, and workflow
 automation for small businesses still doing the work by hand.
 
-The repositories here are private. This page is the index.
+Most of the repositories here are private. The public ones are
+[DAYnNIGHT](https://github.com/BlackCanyonSoftware/dayandnight_BCS), [SiftCode](https://github.com/BlackCanyonSoftware/siftcode_BCS),
+[StockTake](https://github.com/BlackCanyonSoftware/stocktake_BCS), [Off-Limits](https://github.com/BlackCanyonSoftware/off-limits_filter_BCS),
+the [Conduit browser extension](https://github.com/BlackCanyonSoftware/conduit_extension_BCS) and an
+[Azure simulation demo](https://github.com/BlackCanyonSoftware/azure_sim_demo_BCS). This page is the index.
 
 ## Products
 
@@ -27,9 +31,9 @@ engines, groups them into the problems behind them, and ranks those problems
 week over week against the game's own patch history. Three seeds against Elden
 Ring surfaced *"why is everything hostile"* and *"what is poise"* on the first
 run. It runs end to end across fifteen games now, harvested twice a day and
-analysed weekly; the assumption it rests on — that where a question ranks says
-something about what players need — has been measured and has not passed, on a
-sample too thin to settle it either way.
+analysed weekly; the assumption it rests on — that where a question ranks
+says something about what players need — has been measured and has not
+passed, on a sample too thin to settle it either way.
 
 ### TradeSeer
 
@@ -88,8 +92,8 @@ that are not requests at all.
 
 In the demo, sixteen emails from a fictional HVAC contractor's inbox become
 eleven draft estimates, two items in a review queue, and three correctly
-ignored — with no API key, no network and no cost. One codebase serves every
-client; there is never a fork per customer.
+ignored — with no API key, no network and no cost. One codebase is built
+to serve every client, so there is never a fork per customer.
 
 If you spend hours a week retyping the same estimates, that is the conversation
 to have.
