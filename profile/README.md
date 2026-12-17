@@ -69,8 +69,8 @@ A live Windows desktop wallpaper that is the sky outside right now. Real solar
 and lunar positions, real twilight, tonight's moon phase and four thousand
 stars turning at the sidereal rate, computed from your clock and your
 coordinates rather than played back from a video. A full day costs a few
-hundred kilobytes of shader instead of tens of gigabytes of frames, and 0.15%
-of one CPU core to leave running.
+hundred kilobytes of shader instead of tens of gigabytes of frames, and 0.44%
+of one CPU core across two screens to leave running.
 
 ### MixMeeter
 
