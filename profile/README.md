@@ -26,7 +26,10 @@ post about it; they search. Vantage reads the questions they ask search
 engines, groups them into the problems behind them, and ranks those problems
 week over week against the game's own patch history. Three seeds against Elden
 Ring surfaced *"why is everything hostile"* and *"what is poise"* on the first
-run. Milestone 0: the pipeline runs end to end on one game.
+run. It runs end to end across fifteen games now, harvested twice a day and
+analysed weekly; the assumption it rests on — that where a question ranks says
+something about what players need — has been measured and has not passed, on a
+sample too thin to settle it either way.
 
 ### TradeSeer
 
