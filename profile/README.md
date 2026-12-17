@@ -45,10 +45,12 @@ claimed until it is in.
 
 ### Can-AI
 
-A complete local AI stack on one machine with no API spend. One
-OpenAI-compatible endpoint fronts every model, and an orchestrator delegates to
-specialists for coding, image generation, speech and research, loading each on
-demand.
+A private AI assistant suite that runs on your own computer: a web app in
+front of a large local language model, with the tools and approvals that make
+it useful for real work — writing, building software, making pictures and
+audio, and working on your own machines when you allow it. The model, the
+tools and the conversations stay on hardware you own, and text leaves the
+machine only in the modes that use a remote engine.
 
 ### doctools
 
